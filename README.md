@@ -15,11 +15,13 @@ In this repository, you can see how I developed the website and visualized the e
 # Full system block diagram
 
 As we can see, the system consists of 3 entities: 
-<img width="1118" height="716" alt="Full_project" src="https://github.com/user-attachments/assets/0bf2c722-249a-457d-94f5-29b8581b2009" />
+![alt text]<img width="1118" height="716" alt="Full_project" src="https://github.com/user-attachments/assets/0bf2c722-249a-457d-94f5-29b8581b2009" />
 
-The first one is the ##transmitter node with an ESP32, in which are connected all the sensors that receive the environmental data, and a LoRa module. 
-The second part of system is ##receiver part which is the base station for all transmitted nodes as long as it contains an ESP32 connected to LoRa module too and HTTP protocol. The receiver part receives the data and updates the user for any stage of data collection from a LCD monitor. Then, these data are sent to the website via HTTP requests every time the receiver gets a new data packet. 
-Finally, we come to the third part which is the website. The web application follows a client-server architecture,
+The first one is the **_transmitter_** node with an ESP32, in which are connected all the sensors that receive the environmental data, and a LoRa module. 
+
+The second part of system is **_receiver_** part which is the base station for all transmitted nodes as long as it contains an ESP32 connected to LoRa module too and HTTP protocol. The receiver part collects the data and updates the user for any stage of data collection from a LCD monitor. Then, these data are sent to the website via HTTP requests every time the receiver gets a new data packet. 
+
+Finally, we come to the third part which is the **_website_**. The web application follows a client-server architecture,
 separated into three main components: Backend, Web API,
 and Frontend.
 
